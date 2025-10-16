@@ -10,12 +10,12 @@ body {
      padding: 20px;
      background-color: white;
      border-radius: 15px; /* Membuat sudut menjadi melengkung */
-     box-shadow: 0 4px 8px {rgba};{0,0,0,0,.1}: /* Efek bayangan */
+     box-shadow: 0 4px 8px rgba{0,0,0,0,.1}; /* Efek bayangan */
      text-align: center; /*mengetegahkan semua teks di dalam kartu */
 } 
 
 
 .kartu-profil img {
     width: 150px;
-    border-radius: 50%; /*trik untuk membuat gambar */
+    border-radius: 50%; 
 }

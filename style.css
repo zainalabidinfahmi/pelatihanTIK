@@ -1,21 +1,21 @@
 body {
-    background-colora: #FFFFE0; /* Warna kuning cerah */
+    background-color: #FFFFE0; /* Warna kuning cerah */
     font-family: Arial,sans-serif; /* jenis huruf yang bersih dan mudah di baca */
     color: #191970; /*Warna teks utama {biru gelap} */
 }
 
  .Kartu-profil {
-     Width: 300px;
+     width: 300px;
      margin: 50px auto;/* 50px jarak atas/bawah, auto menengahkan kiri/kanan */
      padding: 20px;
      background-color: white;
-     border-radius: 15 px; /* Membuat sudut menjadi melengkung */
-     box-shadow: 0 4px 8px rgba{0,0,0,0,.1}: /* Efek bayangan */
-     teks-align: center; /*mengetegahkan semua teks di dalam kartu */
+     border-radius: 15px; /* Membuat sudut menjadi melengkung */
+     box-shadow: 0 4px 8px {rgba};{0,0,0,0,.1}: /* Efek bayangan */
+     text-align: center; /*mengetegahkan semua teks di dalam kartu */
 } 
 
 
 .kartu-profil img {
-    witdth: 150px;
-    border-radius: 50%; /*trik untuk membuat gamabar 
+    width: 150px;
+    border-radius: 50%; /*trik untuk membuat gambar */
 }
